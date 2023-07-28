@@ -19,3 +19,9 @@ Welcome to the writing-samples wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=ynIKnUnIAfI">
+<img src="https://img.youtube.com/v1/ynIKnUnIAfI/0.jpg" style="width:100%;">
+</a>
+</div>
+

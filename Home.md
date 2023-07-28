@@ -1,6 +1,6 @@
 # Table of Contents 
-1. [My topic title](#Heading-1)
-2. [My topic subtitle](#Heading-2)
+1. [My topic title](#heading-1)
+2. [My topic subtitle](#heading-2)
 
 # Heading 1
 
@@ -14,9 +14,6 @@ Here is my text.
 
 ### Heading 3
 
-#### Heading 4
-
-##### Heading 5
 
 Welcome to the writing-samples wiki!
 
